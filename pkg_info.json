@@ -1,0 +1,8 @@
+{
+  "filename": "TxDb.Mmusculus.UCSC.mm9.knownGene_3.2.2.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "TxDb.Mmusculus.UCSC.mm9.knownGene",
+  "source_ver": "src/contrib/TxDb.Mmusculus.UCSC.mm9.knownGene_3.2.2.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/TxDb.Mmusculus.UCSC.mm9.knownGene_3.2.2.tar.gz",
+  "version": "3.2.2"
+}
